@@ -14,6 +14,10 @@ The project began with a private sports community pilot, covering match records,
 
 The current interface preview illustrates four stages of a volleyball tryout workflow: team and organization navigation, organizer controls, athlete registration, and application status tracking. It represents a design under development, not a verified production release.
 
+[![LIGA mobile interface preview: teams, tryout administration, athlete registration and application tracking](../assets/IMG_1888.png)](../assets/IMG_1888.png)
+
+*Interface preview in Portuguese — click the image to view it at full size.*
+
 ### Engineering
 
 - A web application backed by Cloudflare Workers and D1.
@@ -41,7 +45,7 @@ O projeto começou com um piloto privado de comunidades esportivas, abrangendo r
 
 ### Prévia do produto — recrutamento esportivo
 
-A prévia da interface apresenta quatro etapas do fluxo de peneiras de vôlei: navegação entre equipes e organizações, controles do responsável, inscrição de atletas e acompanhamento da seleção. Trata-se de uma prévia em desenvolvimento, não de uma versão de produção verificada.
+A prévia da interface apresenta quatro etapas do fluxo de peneiras de vôlei: navegação entre equipes e organizações, controles do responsável, inscrição de atletas e acompanhamento da seleção. Trata-se de uma prévia em desenvolvimento, não de uma versão de produção verificada. [Visualizar a imagem em resolução completa](../assets/IMG_1888.png).
 
 ### Engenharia
 
