@@ -10,6 +10,10 @@ LIGA is my independent software project for sports management. As an athlete and
 
 The project began with a private sports community pilot, covering match records, result validation and rankings. Its next iteration expands the experience toward team and organization management, competition workflows and live match information.
 
+### Product preview — team recruitment
+
+The current interface preview illustrates four stages of a volleyball tryout workflow: team and organization navigation, organizer controls, athlete registration, and application status tracking. It represents a design under development, not a verified production release.
+
 ### Engineering
 
 - A web application backed by Cloudflare Workers and D1.
@@ -34,6 +38,10 @@ A LIGA é meu projeto independente de software para gestão esportiva. Como atle
 ### Produto
 
 O projeto começou com um piloto privado de comunidades esportivas, abrangendo registros de partidas, validação de resultados e rankings. A próxima versão amplia essa experiência para a gestão de equipes e organizações, fluxos de competição e informações de partidas ao vivo.
+
+### Prévia do produto — recrutamento esportivo
+
+A prévia da interface apresenta quatro etapas do fluxo de peneiras de vôlei: navegação entre equipes e organizações, controles do responsável, inscrição de atletas e acompanhamento da seleção. Trata-se de uma prévia em desenvolvimento, não de uma versão de produção verificada.
 
 ### Engenharia
 
