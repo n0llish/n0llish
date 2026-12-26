@@ -1,41 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" role="img" aria-labelledby="title desc">
   <title id="title">Davi Fonseca</title>
-  <desc id="desc">Abstract network of connected nodes with a subtle animated signal.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#101419"/>
-      <stop offset="1" stop-color="#1b252a"/>
-    </linearGradient>
-    <linearGradient id="signal">
-      <stop stop-color="#83d5b4" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#a8f3d3"/>
-      <stop offset="1" stop-color="#83d5b4" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="898" height="208" rx="17"/></clipPath>
-  </defs>
+  <desc id="desc">Independent developer. São Paulo, Brazil. Minimal monochrome wordmark.</desc>
   <style>
-    .signal { stroke-dasharray: 45 490; stroke-dashoffset: 45; animation: travel 3.2s ease-in-out 1 both; }
-    @keyframes travel { from { stroke-dashoffset: 45; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { stroke-dashoffset: -490; opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .signal { animation: none; opacity: 0; } }
+    .rule { transform-origin: 48px 170px; animation: reveal 1.1s cubic-bezier(.2,.75,.25,1) both; }
+    @keyframes reveal { from { transform: scaleX(.05); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { .rule { animation: none; } }
   </style>
-  <g clip-path="url(#frame)">
-    <rect x="1" y="1" width="898" height="208" rx="17" fill="url(#background)" stroke="#344148"/>
-    <g fill="none" stroke="#547268" stroke-width="1" opacity=".55">
-      <path d="M630 210V158L690 98V40L729 1"/>
-      <path d="M690 98H759L817 156H900"/>
-      <path d="M759 98V42L801 0"/>
-      <path d="M817 156V210"/>
-      <path d="M759 42H842L900 100"/>
-      <path d="M630 158H694L746 210"/>
-    </g>
-    <path class="signal" d="M630 210V158L690 98H759V42H842L900 100" fill="none" stroke="#a8f3d3" stroke-width="2" stroke-linecap="round"/>
-    <g fill="#172b25" stroke="#83d5b4" stroke-width="1.5">
-      <circle cx="630" cy="158" r="4"/><circle cx="690" cy="98" r="5"/><circle cx="759" cy="98" r="4"/><circle cx="759" cy="42" r="5"/><circle cx="817" cy="156" r="4"/><circle cx="842" cy="42" r="3"/>
-    </g>
-    <rect x="40" y="33" width="24" height="3" rx="1.5" fill="#a8f3d3"/>
-    <text x="74" y="38" fill="#a8f3d3" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="2">SOFTWARE · AI / IA</text>
-    <text x="39" y="107" fill="#f4f7f5" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">Davi Fonseca</text>
-    <text x="42" y="145" fill="#c2ceca" font-family="system-ui, -apple-system, sans-serif" font-size="21">Software development / Desenvolvimento de software</text>
-    <text x="42" y="181" fill="#a6b7b0" font-family="system-ui, -apple-system, sans-serif" font-size="13" letter-spacing="1">SÃO PAULO · BRASIL / BRAZIL</text>
+  <rect x="1" y="1" width="898" height="206" rx="9" fill="#151515" stroke="#353535"/>
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <text x="48" y="48" font-size="15" letter-spacing="2.1" fill="#bcbcbc" font-weight="500">INDEPENDENT DEVELOPER</text>
+    <text x="44" y="117" font-size="67" letter-spacing="-3" fill="#f5f5f5" font-weight="650">Davi Fonseca</text>
+    <text x="48" y="149" font-size="21" fill="#d0d0d0">Software engineering &amp; product development</text>
+    <path d="M48 170H852" stroke="#393939" stroke-width="1"/>
+    <rect class="rule" x="48" y="169" width="70" height="3" rx="1.5" fill="#e5e5e5"/>
+    <text x="48" y="190" font-size="11" letter-spacing="1.5" fill="#bcbcbc">SÃO PAULO / BRAZIL</text>
   </g>
 </svg>
