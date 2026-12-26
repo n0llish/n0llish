@@ -1,35 +1,50 @@
-![Davi Fonseca — Software development / Desenvolvimento de software](./assets/header.svg)
+![Davi Fonseca — Independent developer / Desenvolvedor independente](./assets/header.svg)
 
-[English](#english) · [Português](#português) · [LIGA](#liga) · [Tech stack](#tech-stack--tecnologias)
+[English](#about) · [Português](#português)
 
-## English
+## About
 
-I'm an independent developer and Systems Analysis and Development student based in São Paulo, Brazil. I build web applications and explore how intelligent systems can solve real-world problems.
+I'm a Systems Analysis and Development student and independent developer from São Paulo, Brazil. Outside software, I'm an athlete and volleyball coach. That experience is what led me to build LIGA.
 
-My interests are software architecture, AI agents, adaptive systems, cloud infrastructure and accessible digital experiences. I value thoughtful design, security, simplicity and continuous learning.
+I'm interested in software architecture, product engineering and practical applications of AI. I like working on problems where a simpler interface and sound engineering make a real difference.
 
-## Português
+## Currently building
 
-Sou desenvolvedor independente e estudante de Análise e Desenvolvimento de Sistemas, em São Paulo. Desenvolvo aplicações web e investigo como sistemas inteligentes podem resolver problemas reais.
+**[LIGA](./projects/liga.md)** — Sports management software
 
-Meus interesses incluem arquitetura de software, agentes de IA, sistemas adaptativos, infraestrutura em nuvem e experiências digitais acessíveis. Valorizo design cuidadoso, segurança, simplicidade e aprendizado contínuo.
+My own project for organizing athletes, teams and competitions. I'm currently working on its next iteration: application architecture, interface design, organizational permissions and adaptive AI assistance.
 
-## LIGA
+The project is in private development and validation. [Read the project overview ↗](./projects/liga.md).
 
-**Sports technology / Tecnologia esportiva** · In active development / Em desenvolvimento ativo
+## Technical interests
 
-A personal project that brings athletes, teams, organizations and competitions together. Current work includes evolving the application architecture, refining the interface and accessibility, improving organizational roles and permissions, and exploring adaptive AI integration.
+Web development · Software architecture · Applied AI · Accessibility
 
-Projeto autoral que conecta atletas, equipes, organizações e competições. O desenvolvimento atual inclui a evolução da arquitetura, o refinamento da interface e da acessibilidade, a melhoria das hierarquias e permissões organizacionais e a pesquisa de integração de IA adaptativa.
-
-The source code is private. New features are being developed and validated before release.
-
-O código-fonte é privado. Novas funcionalidades estão em desenvolvimento e validação antes da publicação.
-
-## Tech stack / Tecnologias
-
-`TypeScript` · `JavaScript` · `Node.js` · `HTML` · `CSS` · `SQL` · `Cloudflare Workers` · `D1` · `Git`
+`TypeScript` · `JavaScript` · `Node.js` · `HTML/CSS` · `SQL` · `Cloudflare Workers & D1` · `Git`
 
 ---
 
-<sub>Independent development · Desenvolvimento independente</sub>
+## Português
+
+<details>
+<summary>Leia a apresentação em português</summary>
+
+### Sobre mim
+
+Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor independente de São Paulo. Também sou atleta e professor de vôlei. Essa experiência me levou a criar a LIGA.
+
+Tenho interesse em arquitetura de software, engenharia de produto e aplicações práticas de inteligência artificial. Gosto de trabalhar em problemas nos quais interfaces simples e boas decisões de engenharia fazem a diferença.
+
+### Projeto atual
+
+**[LIGA](./projects/liga.md#português)** — Software de gestão esportiva
+
+Meu projeto autoral para organizar atletas, equipes e competições. Estou trabalhando em sua próxima versão: arquitetura da aplicação, design de interfaces, permissões organizacionais e assistência de IA adaptativa.
+
+O projeto está em desenvolvimento e homologação privada. [Conheça o projeto ↗](./projects/liga.md#português).
+
+### Interesses técnicos
+
+Desenvolvimento web · Arquitetura de software · IA aplicada · Acessibilidade
+
+</details>
