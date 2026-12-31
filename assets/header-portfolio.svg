@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="388" viewBox="0 0 800 388" role="img" aria-labelledby="title desc">
+<title id="title">Davi Fonseca</title>
+<desc id="desc">Estudante de Análise e Desenvolvimento de Sistemas na Anhanguera. Zona Leste, São Paulo. Tecnologia, automação e atendimento.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060b16"/><stop offset=".55" stop-color="#0b1930"/><stop offset="1" stop-color="#071722"/></linearGradient>
+ <radialGradient id="o1"><stop stop-color="#168bd0" stop-opacity=".75"/><stop offset="1" stop-color="#168bd0" stop-opacity="0"/></radialGradient>
+ <radialGradient id="o2"><stop stop-color="#5755d9" stop-opacity=".65"/><stop offset="1" stop-color="#5755d9" stop-opacity="0"/></radialGradient>
+ <radialGradient id="o3"><stop stop-color="#16b8a6" stop-opacity=".48"/><stop offset="1" stop-color="#16b8a6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity=".035"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".42"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <clipPath id="outer"><rect x="1" y="1" width="798" height="386" rx="28"/></clipPath>
+ <clipPath id="inner"><rect x="24" y="24" width="752" height="340" rx="20"/></clipPath>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".10"/></pattern>
+</defs>
+<style>
+ text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+ .a { animation: driftA 14s ease-in-out infinite alternate; }
+ .b { animation: driftB 17s ease-in-out infinite alternate; }
+ .c { animation: driftA 20s ease-in-out infinite alternate-reverse; }
+ .shine { opacity: 0; animation: shine 9s ease-in-out infinite; }
+ .float { animation: float 7s ease-in-out infinite alternate; }
+ .pulse { animation: pulse 4s ease-in-out infinite alternate; }
+ @keyframes driftA { from { transform: translate(-35px,-15px); } to { transform: translate(65px,30px); } }
+ @keyframes driftB { from { transform: translate(40px,20px); } to { transform: translate(-55px,-25px); } }
+ @keyframes shine { 0%,55% { transform: translateX(-850px); opacity:0; } 65% { opacity:1; } 85%,100% { transform: translateX(850px); opacity:0; } }
+ @keyframes float { from { transform: translateY(4px); } to { transform: translateY(-8px); } }
+ @keyframes pulse { from { opacity:.45; } to { opacity:1; } }
+ @media (prefers-reduced-motion: reduce) { .a,.b,.c,.shine,.float,.pulse { animation:none; } }
+</style>
+<g clip-path="url(#outer)">
+ <rect width="800" height="388" fill="url(#bg)"/>
+ <circle class="a" cx="130" cy="58" r="270" fill="url(#o1)"/>
+ <circle class="b" cx="680" cy="369" r="290" fill="url(#o2)"/>
+ <circle class="c" cx="700" cy="20" r="200" fill="url(#o3)"/>
+ <rect width="800" height="388" fill="url(#dots)"/>
+ <g clip-path="url(#inner)">
+  <rect x="24" y="24" width="752" height="340" rx="20" fill="url(#glass)"/>
+  <circle class="pulse" cx="68" cy="86" r="5.5" fill="#e8cd8e"/>
+ <text x="86" y="94" font-size="23" letter-spacing="2" fill="#a5e2f5">ZONA LESTE · SÃO PAULO</text>
+ <text x="59" y="207" font-size="91" font-weight="700" letter-spacing="-3" fill="#f7faff">Davi Fonseca</text>
+ <text x="63" y="267" font-size="32" fill="#d0dceb">Estudante de ADS na Anhanguera</text>
+ <path d="M63 299H737" stroke="#c5efff" opacity=".20"/>
+ <text x="63" y="338" font-size="25" font-weight="500" fill="#f7faff">Tecnologia</text>
+ <circle cx="207" cy="330" r="3.5" fill="#e8cd8e"/>
+ <text x="225" y="338" font-size="25" font-weight="500" fill="#f7faff">Automação</text>
+ <circle cx="378" cy="330" r="3.5" fill="#e8cd8e"/>
+ <text x="396" y="338" font-size="25" font-weight="500" fill="#f7faff">Atendimento</text>
+ <g class="float">
+ <circle cx="690" cy="91" r="46" fill="none" stroke="#c5efff" opacity=".16" stroke-width="1.5"/>
+ <circle cx="690" cy="91" r="68" fill="none" stroke="#c5efff" opacity=".09" stroke-width="1.5"/>
+ <circle cx="690" cy="91" r="22" fill="url(#glass)" stroke="#c5efff" stroke-opacity=".8" stroke-width="2.2"/>
+ <path transform="translate(690 91) scale(0.44)" d="M-36-35C-2-29 17 2 12 48 M-48 13C-15-7 22-10 46 8 M-12-48C-12-15-26 8-39 30 M45-22C22-24 5-20-7-13 M-17 47C-14 24-4 12 8 3" fill="none" stroke="#c5efff" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+</g>
+
+  <polygon class="shine" points="230,0 390,0 290,388 130,388" fill="url(#shine)"/>
+ </g>
+ <rect x="24" y="24" width="752" height="340" rx="20" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</g>
+<rect x="1" y="1" width="798" height="386" rx="28" fill="none" stroke="#39516e" stroke-width="1.5"/>
+</svg>

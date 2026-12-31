@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="302" viewBox="0 0 800 302" role="img" aria-labelledby="title desc">
+<title id="title">LIGA</title>
+<desc id="desc">Plataforma multiesportiva para atletas, equipes e campeonatos. Em homologação privada. PWA · JavaScript · Cloudflare Workers · D1</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060b16"/><stop offset=".55" stop-color="#0b1930"/><stop offset="1" stop-color="#071722"/></linearGradient>
+ <radialGradient id="o1"><stop stop-color="#168bd0" stop-opacity=".75"/><stop offset="1" stop-color="#168bd0" stop-opacity="0"/></radialGradient>
+ <radialGradient id="o2"><stop stop-color="#5755d9" stop-opacity=".65"/><stop offset="1" stop-color="#5755d9" stop-opacity="0"/></radialGradient>
+ <radialGradient id="o3"><stop stop-color="#16b8a6" stop-opacity=".48"/><stop offset="1" stop-color="#16b8a6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity=".035"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".42"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <clipPath id="outer"><rect x="1" y="1" width="798" height="300" rx="28"/></clipPath>
+ <clipPath id="inner"><rect x="24" y="24" width="752" height="254" rx="20"/></clipPath>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".10"/></pattern>
+</defs>
+<style>
+ text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+ .a { animation: driftA 14s ease-in-out infinite alternate; }
+ .b { animation: driftB 17s ease-in-out infinite alternate; }
+ .c { animation: driftA 20s ease-in-out infinite alternate-reverse; }
+ .shine { opacity: 0; animation: shine 9s ease-in-out infinite; }
+ .float { animation: float 7s ease-in-out infinite alternate; }
+ .pulse { animation: pulse 4s ease-in-out infinite alternate; }
+ @keyframes driftA { from { transform: translate(-35px,-15px); } to { transform: translate(65px,30px); } }
+ @keyframes driftB { from { transform: translate(40px,20px); } to { transform: translate(-55px,-25px); } }
+ @keyframes shine { 0%,55% { transform: translateX(-850px); opacity:0; } 65% { opacity:1; } 85%,100% { transform: translateX(850px); opacity:0; } }
+ @keyframes float { from { transform: translateY(4px); } to { transform: translateY(-8px); } }
+ @keyframes pulse { from { opacity:.45; } to { opacity:1; } }
+ @media (prefers-reduced-motion: reduce) { .a,.b,.c,.shine,.float,.pulse { animation:none; } }
+</style>
+<g clip-path="url(#outer)">
+ <rect width="800" height="302" fill="url(#bg)"/>
+ <circle class="a" cx="130" cy="45" r="270" fill="url(#o1)"/>
+ <circle class="b" cx="680" cy="287" r="290" fill="url(#o2)"/>
+ <circle class="c" cx="700" cy="20" r="200" fill="url(#o3)"/>
+ <rect width="800" height="302" fill="url(#dots)"/>
+ <g clip-path="url(#inner)">
+  <rect x="24" y="24" width="752" height="254" rx="20" fill="url(#glass)"/>
+  <text x="63" y="92" font-size="25" font-weight="600" fill="#a5e2f5">01</text>
+ <text x="112" y="98" font-size="57" font-weight="700" letter-spacing="-1.5" fill="#f7faff">LIGA</text>
+ <rect x="389" y="53" width="348" height="55" rx="24.5" fill="url(#glass)" stroke="#c5efff" stroke-opacity=".30"/>
+ <text x="563.0" y="89" text-anchor="middle" font-size="26" fill="#f7faff">Em homologação privada</text>
+ <text x="63" y="157" font-size="30" fill="#d0dceb">Plataforma multiesportiva para atletas, </text>
+ <text x="63" y="197" font-size="30" fill="#d0dceb">equipes e campeonatos.</text>
+ <path d="M63 224H737" stroke="#c5efff" opacity=".18"/>
+ <text x="63" y="263" font-size="26" fill="#a5e2f5">PWA · JavaScript · Cloudflare Workers · D1</text>
+  <polygon class="shine" points="230,0 390,0 290,302 130,302" fill="url(#shine)"/>
+ </g>
+ <rect x="24" y="24" width="752" height="254" rx="20" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</g>
+<rect x="1" y="1" width="798" height="300" rx="28" fill="none" stroke="#39516e" stroke-width="1.5"/>
+</svg>
