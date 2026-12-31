@@ -53,6 +53,8 @@ O código e o ambiente de teste da LIGA são privados. As tecnologias indicadas 
 
 Busco uma oportunidade **CLT ou de estágio** em tecnologia, suporte técnico, atendimento, operações ou bancos, de segunda a sexta-feira.
 
+**LinkedIn:** [linkedin.com/in/davibossan](https://www.linkedin.com/in/davibossan/)
+
 
 ---
 
