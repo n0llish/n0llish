@@ -1,50 +1,66 @@
-![Davi Fonseca — Independent developer / Desenvolvedor independente](./assets/header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-portfolio.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-portfolio-light.svg">
+  <img alt="Davi Fonseca — estudante de ADS na Anhanguera, na Zona Leste de São Paulo. Tecnologia, automação e atendimento." src="./assets/header-portfolio.svg" width="100%">
+</picture>
 
-[English](#about) · [Português](#português)
+<p align="center">
+  <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
+  <a href="#o-que-estou-construindo">O que estou construindo</a> &nbsp;·&nbsp;
+  <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
+  <a href="#stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#contato">Contato</a>
+</p>
 
-## About
+## Sobre
 
-I'm a Systems Analysis and Development student and independent developer from São Paulo, Brazil. Outside software, I'm an athlete and volleyball coach. That experience is what led me to build LIGA.
+Olá, sou o **Davi**. Estudo Análise e Desenvolvimento de Sistemas na Anhanguera e moro na **Zona Leste de São Paulo**.
 
-I'm interested in software architecture, product engineering and practical applications of AI. I like working on problems where a simpler interface and sound engineering make a real difference.
+Trabalhei no varejo, com atendimento ao cliente e vendas. Foi ali que aprendi a entender o que a pessoa precisa. Hoje uso essa experiência para criar sites, páginas de vendas e automações, atividades que desenvolvo em projetos autônomos desde 2023.
 
-## Currently building
+Fora da tela, jogo vôlei e dou aulas para crianças.
 
-**[LIGA](./projects/liga.md)** — Sports management software
+## O que estou construindo
 
-My own project for organizing athletes, teams and competitions. I'm currently working on its next iteration: application architecture, interface design, organizational permissions and adaptive AI assistance.
+A **LIGA** nasceu da minha experiência na quadra. É uma plataforma multiesportiva para organizar atletas, equipes e campeonatos, hoje em **homologação privada**.
 
-The project is in private development and validation. [Read the project overview ↗](./projects/liga.md).
+Idealizei e conduzo o projeto: defino as regras de negócio e as permissões para validar placares e atualizar o ranking, planejo a estrutura do sistema e coordeno agentes de IA, como Cursor, Codex e Claude, na implementação, nos testes e na documentação.
 
-## Technical interests
+## Projetos
 
-Web development · Software architecture · Applied AI · Accessibility
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projeto-liga.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projeto-liga-light.svg">
+  <img alt="LIGA — Plataforma multiesportiva para atletas, equipes e campeonatos. Em homologação privada. Tecnologias do projeto: PWA, JavaScript, Cloudflare Workers e D1." src="./assets/projeto-liga.svg" width="100%">
+</picture>
 
-`TypeScript` · `JavaScript` · `Node.js` · `HTML/CSS` · `SQL` · `Cloudflare Workers & D1` · `Git`
+| Projeto | Descrição |
+| --- | --- |
+| **SINAPSE** | **Experimental.** Experimentos com uma vida digital simulada e redes neurais pulsadas. |
+
+O código e o ambiente de teste da LIGA são privados. As tecnologias indicadas no cartão são as usadas no projeto.
+
+## Stack
+
+- **Web:** HTML e CSS. Noções de JavaScript e React.
+- **Versionamento e nuvem:** noções de Git/GitHub e Cloudflare.
+- **Automação:** noções de automação de processos.
+- **IA generativa:** uso agentes de IA para construir, revisar e documentar projetos, enquanto aprendo a programar com mais autonomia.
+- **Suporte técnico:** Windows, Linux e manutenção de computadores.
+- **Atendimento:** atendimento ao cliente, vendas e negociação.
+
+## Contato
+
+Busco uma oportunidade **CLT ou de estágio** em tecnologia, suporte técnico, atendimento, operações ou bancos, de segunda a sexta-feira.
+
 
 ---
 
-## Português
-
 <details>
-<summary>Leia a apresentação em português</summary>
+<summary>About me in English</summary>
 
-### Sobre mim
+<br>
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor independente de São Paulo. Também sou atleta e professor de vôlei. Essa experiência me levou a criar a LIGA.
-
-Tenho interesse em arquitetura de software, engenharia de produto e aplicações práticas de inteligência artificial. Gosto de trabalhar em problemas nos quais interfaces simples e boas decisões de engenharia fazem a diferença.
-
-### Projeto atual
-
-**[LIGA](./projects/liga.md#português)** — Software de gestão esportiva
-
-Meu projeto autoral para organizar atletas, equipes e competições. Estou trabalhando em sua próxima versão: arquitetura da aplicação, design de interfaces, permissões organizacionais e assistência de IA adaptativa.
-
-O projeto está em desenvolvimento e homologação privada. [Conheça o projeto ↗](./projects/liga.md#português).
-
-### Interesses técnicos
-
-Desenvolvimento web · Arquitetura de software · IA aplicada · Acessibilidade
+I'm a Systems Analysis and Development student at Anhanguera, in São Paulo, Brazil. I come from retail sales and customer service, and I coach children's volleyball. I lead LIGA, a multisport platform currently in private validation. I build software with the help of AI agents.
 
 </details>
