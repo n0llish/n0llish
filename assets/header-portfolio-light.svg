@@ -1,61 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="388" viewBox="0 0 800 388" role="img" aria-labelledby="title desc">
-<title id="title">Davi Fonseca</title>
-<desc id="desc">Estudante de Análise e Desenvolvimento de Sistemas na Anhanguera. Zona Leste, São Paulo. Tecnologia, automação e atendimento.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="title desc">
+<title id="title">Davi Fonseca</title><desc id="desc">Desenvolvimento web com IA. Zona Leste de São Paulo. Tecnologia, automação e atendimento.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef4ff"/><stop offset=".55" stop-color="#e5effb"/><stop offset="1" stop-color="#e4f5f2"/></linearGradient>
- <radialGradient id="o1"><stop stop-color="#83c7f2" stop-opacity=".75"/><stop offset="1" stop-color="#83c7f2" stop-opacity="0"/></radialGradient>
- <radialGradient id="o2"><stop stop-color="#aaa6f5" stop-opacity=".65"/><stop offset="1" stop-color="#aaa6f5" stop-opacity="0"/></radialGradient>
- <radialGradient id="o3"><stop stop-color="#83daca" stop-opacity=".48"/><stop offset="1" stop-color="#83daca" stop-opacity="0"/></radialGradient>
- <linearGradient id="glass" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff" stop-opacity=".72"/><stop offset="1" stop-color="#fff" stop-opacity=".32"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity="1"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
- <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
- <clipPath id="outer"><rect x="1" y="1" width="798" height="386" rx="28"/></clipPath>
- <clipPath id="inner"><rect x="24" y="24" width="752" height="340" rx="20"/></clipPath>
- <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#17324f" opacity=".10"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8effb"/><stop offset=".36" stop-color="#f5f7ff"/><stop offset=".72" stop-color="#e8f2f7"/><stop offset="1" stop-color="#edf0fa"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset=".48" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity=".60"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity="1"/><stop offset=".42" stop-color="#ffffff" stop-opacity=".55"/><stop offset=".75" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity=".95"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ball" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#9dcfff" stop-opacity=".30"/><stop offset="1" stop-color="#8b7cf5" stop-opacity=".38"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#627493" flood-opacity=".18"/></filter>
+<clipPath id="outer"><rect x="1" y="1" width="718" height="378" rx="30"/></clipPath>
+<clipPath id="panel"><rect x="20" y="20" width="680" height="340" rx="22"/></clipPath>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#25405e" opacity=".10"/></pattern>
 </defs>
 <style>
- text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
- .a { animation: driftA 14s ease-in-out infinite alternate; }
- .b { animation: driftB 17s ease-in-out infinite alternate; }
- .c { animation: driftA 20s ease-in-out infinite alternate-reverse; }
- .shine { opacity: 0; animation: shine 9s ease-in-out infinite; }
- .float { animation: float 7s ease-in-out infinite alternate; }
- .pulse { animation: pulse 4s ease-in-out infinite alternate; }
- @keyframes driftA { from { transform: translate(-35px,-15px); } to { transform: translate(65px,30px); } }
- @keyframes driftB { from { transform: translate(40px,20px); } to { transform: translate(-55px,-25px); } }
- @keyframes shine { 0%,55% { transform: translateX(-850px); opacity:0; } 65% { opacity:1; } 85%,100% { transform: translateX(850px); opacity:0; } }
- @keyframes float { from { transform: translateY(4px); } to { transform: translateY(-8px); } }
- @keyframes pulse { from { opacity:.45; } to { opacity:1; } }
- @media (prefers-reduced-motion: reduce) { .a,.b,.c,.shine,.float,.pulse { animation:none; } }
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+.o1{animation:m1 16s ease-in-out infinite alternate}
+.o2{animation:m2 19s ease-in-out infinite alternate}
+.o3{animation:m1 22s ease-in-out infinite alternate-reverse}
+.float{animation:float 8s ease-in-out infinite alternate}
+.shine{opacity:0;animation:shine 11s ease-in-out infinite}
+@keyframes m1{from{transform:translate(-30px,-12px)}to{transform:translate(42px,25px)}}
+@keyframes m2{from{transform:translate(28px,15px)}to{transform:translate(-35px,-20px)}}
+@keyframes float{from{transform:translateY(3px)}to{transform:translateY(-7px)}}
+@keyframes shine{0%,60%{transform:translateX(-800px);opacity:0}68%{opacity:1}88%,100%{transform:translateX(800px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.o1,.o2,.o3,.float,.shine{animation:none}.shine{opacity:0}}
 </style>
 <g clip-path="url(#outer)">
- <rect width="800" height="388" fill="url(#bg)"/>
- <circle class="a" cx="130" cy="58" r="270" fill="url(#o1)"/>
- <circle class="b" cx="680" cy="369" r="290" fill="url(#o2)"/>
- <circle class="c" cx="700" cy="20" r="200" fill="url(#o3)"/>
- <rect width="800" height="388" fill="url(#dots)"/>
- <g clip-path="url(#inner)">
-  <rect x="24" y="24" width="752" height="340" rx="20" fill="url(#glass)"/>
-  <circle class="pulse" cx="68" cy="86" r="5.5" fill="#8c6520"/>
- <text x="86" y="94" font-size="23" letter-spacing="2" fill="#124f6c">ZONA LESTE · SÃO PAULO</text>
- <text x="59" y="207" font-size="91" font-weight="700" letter-spacing="-3" fill="#0d1b30">Davi Fonseca</text>
- <text x="63" y="267" font-size="32" fill="#293e57">Estudante de ADS na Anhanguera</text>
- <path d="M63 299H737" stroke="#17658d" opacity=".20"/>
- <text x="63" y="338" font-size="25" font-weight="500" fill="#0d1b30">Tecnologia</text>
- <circle cx="207" cy="330" r="3.5" fill="#8c6520"/>
- <text x="225" y="338" font-size="25" font-weight="500" fill="#0d1b30">Automação</text>
- <circle cx="378" cy="330" r="3.5" fill="#8c6520"/>
- <text x="396" y="338" font-size="25" font-weight="500" fill="#0d1b30">Atendimento</text>
- <g class="float">
- <circle cx="690" cy="91" r="46" fill="none" stroke="#17658d" opacity=".16" stroke-width="1.5"/>
- <circle cx="690" cy="91" r="68" fill="none" stroke="#17658d" opacity=".09" stroke-width="1.5"/>
- <circle cx="690" cy="91" r="22" fill="url(#glass)" stroke="#17658d" stroke-opacity=".8" stroke-width="2.2"/>
- <path transform="translate(690 91) scale(0.44)" d="M-36-35C-2-29 17 2 12 48 M-48 13C-15-7 22-10 46 8 M-12-48C-12-15-26 8-39 30 M45-22C22-24 5-20-7-13 M-17 47C-14 24-4 12 8 3" fill="none" stroke="#17658d" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+<rect width="720" height="380" fill="url(#bg)"/>
+<g filter="url(#blur)">
+<ellipse class="o1" cx="110" cy="76.0" rx="180" ry="130" fill="#8dbbff" opacity=".72"/>
+<ellipse class="o2" cx="620" cy="273.6" rx="190" ry="150" fill="#c1adfa" opacity=".65"/>
+<ellipse class="o3" cx="410" cy="19.0" rx="130" ry="85" fill="#8ddbd9" opacity=".42"/>
 </g>
-
-  <polygon class="shine" points="230,0 390,0 290,388 130,388" fill="url(#shine)"/>
- </g>
- <rect x="24" y="24" width="752" height="340" rx="20" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<rect width="720" height="380" fill="url(#grid)"/>
+<rect x="20" y="20" width="680" height="340" rx="22" fill="url(#glass)" filter="url(#shadow)"/>
+<g clip-path="url(#panel)">
+<path d="M42 21H678" stroke="#fff" stroke-opacity=".35"/>
+<rect x="48" y="49" width="270" height="40" rx="20" fill="url(#glass)" stroke="url(#edge)"/>
+<circle cx="70" cy="69" r="4.5" fill="#164f83"/>
+<text x="84" y="76" font-size="20" fill="#293a51">Zona Leste · São Paulo</text>
+<text x="46" y="185" font-size="76" letter-spacing="-2.8" font-weight="700" fill="#101b2e">Davi Fonseca</text>
+<text x="49" y="235" font-size="29" fill="#293a51">Desenvolvimento web com IA</text>
+<g class="float" transform-origin="center">
+<g transform="translate(596 80) scale(0.46)">
+<rect x="-83" y="-83" width="166" height="166" rx="43" transform="rotate(12)" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+<circle r="51" fill="url(#ball)" stroke="#fff" stroke-opacity=".72" stroke-width="1.5"/>
+<clipPath id="ballclip"><circle r="50"/></clipPath>
+<g clip-path="url(#ballclip)" fill="none" stroke="#25405e" stroke-opacity=".48" stroke-width="1.8">
+<path d="M-38-36C-5-35 18-8 17 52"/>
+<path d="M-52 12C-20-12 24-17 52 1"/>
+<path d="M-9-52C-7-22-26 1-49 15"/>
+<path d="M46-25C20-29-1-23-12-8"/>
+<path d="M-21 49C-16 23-4 8 9-2"/>
 </g>
-<rect x="1" y="1" width="798" height="386" rx="28" fill="none" stroke="#b7c9dc" stroke-width="1.5"/>
+<path d="M-31-32C-21-43-8-46 4-45" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4" stroke-linecap="round"/>
+</g></g>
+<rect x="46" y="275" width="628" height="65" rx="18" fill="url(#glass)" stroke="url(#edge)"/>
+<g font-size="23" font-weight="500" fill="#101b2e" text-anchor="middle">
+<text x="150" y="315">Tecnologia</text><text x="360" y="315">Automação</text><text x="570" y="315">Atendimento</text>
+</g>
+<path d="M257 291V324M462 291V324" stroke="#25405e" stroke-opacity=".18"/>
+<polygon class="shine" points="240,0 370,0 250,380 120,380" fill="url(#shine)"/>
+</g>
+<rect x="20.5" y="20.5" width="679" height="339" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.3"/>
+</g>
+<rect x="1" y="1" width="718" height="378" rx="30" fill="none" stroke="#bac8dc"/>
 </svg>
