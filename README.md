@@ -1,22 +1,22 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-portfolio.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-portfolio-light.svg">
-  <img alt="Davi Fonseca — estudante de ADS na Anhanguera, na Zona Leste de São Paulo. Tecnologia, automação e atendimento." src="./assets/header-portfolio.svg" width="100%">
+  <img alt="Davi Fonseca — desenvolvimento web com IA. Zona Leste de São Paulo. Tecnologia, automação e atendimento." src="./assets/header-portfolio.svg" width="100%">
 </picture>
 
 <p align="center">
-  <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
-  <a href="#o-que-estou-construindo">O que estou construindo</a> &nbsp;·&nbsp;
-  <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
-  <a href="#stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#sobre">Sobre</a>  · 
+  <a href="#o-que-estou-construindo">O que estou construindo</a>  · 
+  <a href="#projetos">Projetos</a>  · 
+  <a href="#stack">Stack</a>  · 
   <a href="#contato">Contato</a>
 </p>
 
 ## Sobre
 
-Olá, sou o **Davi**. Estudo Análise e Desenvolvimento de Sistemas na Anhanguera e moro na **Zona Leste de São Paulo**.
+Olá, sou o **Davi**. Trabalho com desenvolvimento web, IA e automação e moro na **Zona Leste de São Paulo**. Cursei Análise e Desenvolvimento de Sistemas na Anhanguera (curso trancado) e sigo estudando tecnologia por conta própria.
 
-Trabalhei no varejo, com atendimento ao cliente e vendas. Foi ali que aprendi a entender o que a pessoa precisa. Hoje uso essa experiência para criar sites, páginas de vendas e automações, atividades que desenvolvo em projetos autônomos desde 2023.
+Desde 2023, crio sites, páginas web e automações em projetos autônomos. Minha experiência com atendimento ao cliente me ajuda a entender o que as pessoas precisam.
 
 Fora da tela, jogo vôlei e dou aulas para crianças.
 
@@ -40,21 +40,32 @@ Idealizei e conduzo o projeto: defino as regras de negócio e as permissões par
 
 O código e o ambiente de teste da LIGA são privados. As tecnologias indicadas no cartão são as usadas no projeto.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divisor-portfolio.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divisor-portfolio-light.svg">
+  <img alt="" src="./assets/divisor-portfolio.svg" width="100%">
+</picture>
+
 ## Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-portfolio.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-portfolio-light.svg">
+  <img alt="HTML, CSS, JavaScript, React, Git, GitHub e Cloudflare." src="./assets/stack-portfolio.svg" width="100%">
+</picture>
 
 - **Web:** HTML e CSS. Noções de JavaScript e React.
 - **Versionamento e nuvem:** noções de Git/GitHub e Cloudflare.
 - **Automação:** noções de automação de processos.
 - **IA generativa:** uso agentes de IA para construir, revisar e documentar projetos, enquanto aprendo a programar com mais autonomia.
 - **Suporte técnico:** Windows, Linux e manutenção de computadores.
-- **Atendimento:** atendimento ao cliente, vendas e negociação.
+- **Atendimento:** comunicação com clientes e levantamento de necessidades.
 
 ## Contato
 
-Busco uma oportunidade **CLT ou de estágio** em tecnologia, suporte técnico, atendimento, operações ou bancos, de segunda a sexta-feira.
+Busco uma oportunidade **CLT** em tecnologia, suporte técnico, atendimento, operações ou bancos, de segunda a sexta-feira.
 
 **LinkedIn:** [linkedin.com/in/davibossan](https://www.linkedin.com/in/davibossan/)
-
 
 ---
 
@@ -63,6 +74,6 @@ Busco uma oportunidade **CLT ou de estágio** em tecnologia, suporte técnico, a
 
 <br>
 
-I'm a Systems Analysis and Development student at Anhanguera, in São Paulo, Brazil. I come from retail sales and customer service, and I coach children's volleyball. I lead LIGA, a multisport platform currently in private validation. I build software with the help of AI agents.
+I live in São Paulo, Brazil, and focus on web development, AI, and automation. I'm a former Systems Analysis and Development student at Anhanguera (course on hold), and I continue learning technology on my own. I lead LIGA, a multisport platform currently in private validation. I build software with the help of AI agents. I'm looking for a full-time CLT role. I also coach children's volleyball.
 
 </details>
